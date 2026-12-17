@@ -19,7 +19,7 @@
     '.announce', '.site-header', '.booking-panel',
     '.attraction-card', '.benefits-strip', '.section-heading', '.tees-section h2',
     '.attractions-section h2', '.filter-btn', '.product-card',
-    '.story-copy h2', '.story-copy p', '.story-copy .button',
+    '.section-copy p', '.story-copy h2', '.story-copy p', '.story-copy .button',
     '.footer-brand', '.footer-links h3', '.footer-links a', '.footer-note', '.footer-bottom span',
     '.balloon-toggle'
   ].join(',');
@@ -27,7 +27,7 @@
   // For these only the glyph lines block balloons; the surrounding background stays free to fill.
   var TEXT_SELECTOR = [
     '.section-heading', '.tees-section h2', '.attractions-section h2',
-    '.story-copy h2', '.story-copy p',
+    '.section-copy p', '.story-copy h2', '.story-copy p',
     '.footer-brand', '.footer-links h3', '.footer-links a', '.footer-note', '.footer-bottom span'
   ].join(',');
   var textRange = document.createRange();
